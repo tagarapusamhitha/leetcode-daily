@@ -30,6 +30,7 @@ No local Python installation or C: drive folder is required for the automatic or
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/1450-number-of-students-doing-homework-at-a-given-time/) | Easy |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
