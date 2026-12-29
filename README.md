@@ -31,6 +31,7 @@ No local Python installation or C: drive folder is required for the automatic or
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/1450-number-of-students-doing-homework-at-a-given-time/) | Easy |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -52,4 +53,8 @@ No local Python installation or C: drive folder is required for the automatic or
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1502-can-make-arithmetic-progression-from-sequence](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 <!---LeetCode Topics End-->
