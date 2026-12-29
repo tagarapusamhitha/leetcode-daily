@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Arrays Strings Hashing Linked_List Two_Pointers Binary_Search Sliding_Window Stack Queue Trees Graphs Dynamic_Programming Heap_Priority_Queue Backtracking Greedy Sorting Math Bit_Manipulation Database Trie Union_Find Simulation
+          git add -A
           if git diff --cached --quiet; then
             echo "No topic-folder changes to commit."
           else
