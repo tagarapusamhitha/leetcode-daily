@@ -57,4 +57,12 @@ No local Python installation or C: drive folder is required for the automatic or
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2485-find-the-pivot-integer](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/2485-find-the-pivot-integer/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2485-find-the-pivot-integer](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/2485-find-the-pivot-integer/) | Easy |
 <!---LeetCode Topics End-->
