@@ -1,0 +1,26 @@
+# LeetCode Daily — Python
+
+Daily LeetCode practice, synced from LeetCode and organized by **all applicable topic tags**.
+
+## How it works
+
+1. Submit a Python solution on LeetCode and get **Accepted**.
+2. LeetHub uploads the problem folder (including its Python file and README) to this repository.
+3. GitHub Actions reads the problem slug from the LeetHub README and retrieves its public topic tags from LeetCode.
+4. The Python solution is copied into **every matching topic folder**.
+
+## Repository layout
+
+- Numbered problem folders are the original LeetHub submissions.
+- Topic folders such as `Arrays/`, `Hashing/`, `Linked_List/`, and `Trees/` contain copies for revision.
+- A problem can appear in multiple topic folders when LeetCode assigns multiple tags.
+
+## Automation
+
+The workflow is in `.github/workflows/topic-organizer.yml`. It runs after pushes to `main` and can also be started manually from **Actions → Organize LeetCode solutions by topic → Run workflow**.
+
+No LeetCode session cookie or password is stored in this repository. The organizer uses the public LeetCode question metadata endpoint. If LeetCode is temporarily unavailable, rerun the workflow later.
+
+## Local setup
+
+No local Python installation or C: drive folder is required for the automatic organization. GitHub Actions runs the organizer in GitHub's hosted environment.
