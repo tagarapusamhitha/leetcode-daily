@@ -1,0 +1,37 @@
+name: Organize LeetCode solutions by topic
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  organize:
+    # Commits made with GITHUB_TOKEN do not trigger another push workflow.
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Organize solutions into every LeetCode topic
+        run: python scripts/organize_topics.py
+
+      - name: Commit topic folders
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Arrays Strings Hashing Linked_List Two_Pointers Binary_Search Sliding_Window Stack Queue Trees Graphs Dynamic_Programming Heap_Priority_Queue Backtracking Greedy Sorting Math Bit_Manipulation Database Trie Union_Find Simulation
+          if git diff --cached --quiet; then
+            echo "No topic-folder changes to commit."
+          else
+            git commit -m "Organize LeetCode solutions by topic"
+            git push
+          fi
