@@ -24,3 +24,31 @@ No LeetCode session cookie or password is stored in this repository. The organiz
 ## Local setup
 
 No local Python installation or C: drive folder is required for the automatic organization. GitHub Actions runs the organizer in GitHub's hosted environment.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+<!---LeetCode Topics End-->
