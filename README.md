@@ -32,6 +32,7 @@ No local Python installation or C: drive folder is required for the automatic or
 | ------- | ------- |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/1450-number-of-students-doing-homework-at-a-given-time/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -67,4 +68,16 @@ No local Python installation or C: drive folder is required for the automatic or
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2485-find-the-pivot-integer](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/2485-find-the-pivot-integer/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/tagarapusamhitha/leetcode-daily/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
